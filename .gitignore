@@ -1,0 +1,33 @@
+# Rust build files
+target/
+
+# Android build files
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+
+# Firmware and Android release files
+*.btf
+*.apk
+/RadioCore/*.bin
+
+# Backups and temporary files
+*.bak
+*.old
+*.tmp
+*BACKUP*
+.gradle.zip
+
+# Private configuration and credentials
+.env
+radios.toml
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Operating system files
+Thumbs.db
+.DS_Store

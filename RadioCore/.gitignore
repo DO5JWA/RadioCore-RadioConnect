@@ -1,0 +1,11 @@
+/target
+*.bin
+*.btf
+.DS_Store
+__pycache__/
+!assets/words/dict.bin
+/.claude/worktrees/
+.env
+personal.just
+/.venv/
+!tools/mkairlines-fixture.bin
